@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "demo-partial-code-mode": {
+      "command": "uv",
+      "args": [
+        "run",
+        "python",
+        "examples/partial_code_mode/demo_server.py"
+      ],
+      "env": {},
+      "description": "Demo MCP Server showcasing PartialCodeMode functionality with selective tool exposure"
+    }
+  }
+}
